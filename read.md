@@ -9,9 +9,12 @@ This project loads a pre-trained sentiment analysis model and a vectorizer to pr
 ## Files
 
 - `app.py` - Streamlit application entry point.
-- `IMDB Dataset.csv` - Dataset containing movie reviews.
 - `sentiment_model.pkl` - Saved trained sentiment model.
 - `vectorizer.pkl` - Saved text vectorizer used to transform input reviews.
+
+## Dataset
+
+- Download the dataset from: [IMDB Dataset of 50K Movie Reviews](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews)
 
 ## Requirements
 
@@ -43,3 +46,4 @@ streamlit run app.py
 
 - Make sure `sentiment_model.pkl` and `vectorizer.pkl` are present in the project directory.
 - This application assumes the model predicts labels `positive` and `negative`.
+- The dataset is not stored in the repository; download it from the link above if needed.
